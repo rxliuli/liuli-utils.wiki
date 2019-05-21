@@ -2,7 +2,7 @@
 
 ## 快速入门
 
-- [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+- [5 分钟试试看](https://github.com/rxliuli/rx-util/wiki/Getting-Started-with-Kingfisher)
 - [API 参考](http://rx-util.rxliuli.com/)
 
 ## 交流
