@@ -4,7 +4,7 @@
 
 ## 快速入门
 
-- [5 分钟试试看](https://github.com/rxliuli/rx-util/wiki/Getting-Started-with-Kingfisher)
+- [5 分钟试试看](https://github.com/rxliuli/rx-util/wiki/Getting-Started-with-rx-util)
 - [API 参考](http://rx-util.rxliuli.com/)
 
 ## 交流
