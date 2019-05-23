@@ -15,4 +15,4 @@
 
 ## 信息
 
-- [更新日志](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+- [更新日志](https://github.com/rxliuli/rx-util/blob/master/CHANGELOG.md)
