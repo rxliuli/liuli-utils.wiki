@@ -4,7 +4,7 @@
 
 ## 快速入门
 
-- [5 分钟试试看](https://github.com/rxliuli/rx-util/wiki/5 分钟试试看)
+- [5 分钟试试看](https://github.com/rxliuli/rx-util/wiki/5-分钟试试看)
 - [API 参考](http://rx-util.rxliuli.com/)
 
 ## 交流
